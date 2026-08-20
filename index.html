@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<!-- saved from url=(0087)file:///C:/Users/sagar/Downloads/RoutineTracker/RoutineTracker/docs/privacy-policy.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Daynotch</title>
+<style>
+  :root {
+    --bg: #ffffff;
+    --fg: #1a1c19;
+    --muted: #5a615a;
+    --rule: #dfe4dd;
+    --accent: #29652f;
+    --card: #f4f8f1;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #111410;
+      --fg: #e0e4db;
+      --muted: #a8b0a5;
+      --rule: #2c322b;
+      --accent: #92d48d;
+      --card: #191d17;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 3rem 1.25rem 5rem;
+    background: var(--bg);
+    color: var(--fg);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  main { max-width: 43rem; margin: 0 auto; }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 .4rem; letter-spacing: -.02em; }
+  h2 {
+    font-size: 1.15rem; margin: 2.5rem 0 .6rem; letter-spacing: -.01em;
+    padding-top: 1.25rem; border-top: 1px solid var(--rule);
+  }
+  h2:first-of-type { border-top: 0; padding-top: 0; }
+  .sub { color: var(--muted); margin: 0 0 2rem; font-size: .95rem; }
+  .lede {
+    background: var(--card); border-left: 3px solid var(--accent);
+    padding: 1rem 1.15rem; border-radius: 0 8px 8px 0; margin: 0 0 2rem;
+  }
+  .lede p { margin: 0; }
+  ul { padding-left: 1.25rem; }
+  li { margin: .4rem 0; }
+  table { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: .95rem; }
+  th, td { text-align: left; padding: .6rem .7rem; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  th { font-weight: 600; }
+  code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: .875em; background: var(--card); padding: .1rem .35rem; border-radius: 4px;
+  }
+  a { color: var(--accent); }
+  footer { margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid var(--rule); color: var(--muted); font-size: .9rem; }
+  .wrap { overflow-x: auto; }
+</style>
+</head>
+<body>
+<main>
+
+  <h1>Privacy Policy — Daynotch</h1>
+  <p class="sub">Last updated: 19 August 2026</p>
+
+  <div class="lede">
+    <p><strong>Daynotch does not collect, transmit, or share any of your data.</strong>
+    Everything you log stays on your own device. The app has no user accounts, no servers, no
+    analytics, no advertising, and no third-party SDKs. It does not request internet access from
+    Android, so it is technically incapable of sending your information anywhere.</p>
+  </div>
+
+  <h2>Who this covers</h2>
+  <p>This policy applies to the Daynotch Android application
+  (<code>com.sagar.daynotch</code>), distributed on Google Play. In this document,
+  "the app" means that application and "we" means its individual developer.</p>
+
+  <h2>What the app stores</h2>
+  <p>The app stores the following on your device, in a private application database that other
+  apps cannot read:</p>
+  <ul>
+    <li>Routine tasks you create — title, description, time of day, and whether reminders are on</li>
+    <li>Your daily completion history for those tasks</li>
+    <li>Food entries you log, and any custom foods you add</li>
+    <li>Your daily calorie and macronutrient targets</li>
+    <li>Workout sessions, exercises, and sets, including weights, reps, duration and distance</li>
+  </ul>
+  <p>The app does not ask for and does not store your name, email address, phone number, location,
+  contacts, photos, device identifiers, or any advertising ID.</p>
+
+  <h2>What leaves your device</h2>
+  <p>Nothing is sent to us, because there is nowhere for it to be sent. The app declares no
+  <code>INTERNET</code> permission, so Android blocks it from making any network connection.</p>
+  <p>There are exactly two ways data can move off the device, and you control both:</p>
+  <ul>
+    <li><strong>Android Auto Backup.</strong> If you have Android's backup feature switched on,
+    Android may copy the app's database to <em>your own</em> Google Drive account, so a new phone
+    can restore it. This is a feature of the Android operating system, governed by
+    <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>. The data goes to
+    your Drive storage, not to us — we have no access to it. You can turn this off in your device's
+    system settings under Backup.</li>
+    <li><strong>Backup files you export yourself.</strong> Settings → Export a backup writes your
+    data to a JSON file at a location you pick. Once you have exported it, that file is yours to
+    manage; if you place it in a cloud folder or send it to someone, it travels with whatever
+    service you chose.</li>
+  </ul>
+
+  <h2>Permissions, and why each one exists</h2>
+  <div class="wrap">
+  <table>
+    <thead><tr><th>Permission</th><th>Why the app asks</th></tr></thead>
+    <tbody>
+      <tr>
+        <td><code>POST_NOTIFICATIONS</code></td>
+        <td>To show a reminder notification at the time you set for a task. If you decline, every
+        other part of the app keeps working — you simply will not get reminders.</td>
+      </tr>
+      <tr>
+        <td><code>SCHEDULE_EXACT_ALARM</code></td>
+        <td>So a reminder set for 9:00 arrives at 9:00. Without it, Android batches notifications
+        and yours may be up to ten minutes late; the app falls back to that behaviour
+        automatically rather than failing.</td>
+      </tr>
+      <tr>
+        <td><code>RECEIVE_BOOT_COMPLETED</code></td>
+        <td>Android discards all scheduled alarms when the device restarts. This lets the app
+        re-create your reminders after a reboot so they do not silently stop.</td>
+      </tr>
+    </tbody>
+  </table>
+  </div>
+  <p>None of these permissions give the app access to your personal information, and none are used
+  for tracking or profiling.</p>
+
+  <h2>Analytics, advertising and tracking</h2>
+  <p>There are none. The app contains no analytics library, no crash reporting service, no
+  advertising network, and no social media SDK. Nobody, including us, receives usage statistics,
+  crash reports containing your data, or behavioural information from the app.</p>
+  <p>Google Play itself collects aggregate install and crash statistics for any app on the store.
+  Those are produced by Google Play, not by code in this app, are not linked to your logged
+  content, and are covered by
+  <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</p>
+
+  <h2>Deleting your data</h2>
+  <p>Because your data never leaves your device, you have complete control over it:</p>
+  <ul>
+    <li><strong>Delete everything from inside the app:</strong> Settings → Delete all data. This
+    erases every task, meal and workout permanently and immediately.</li>
+    <li><strong>Uninstall the app.</strong> Removing it deletes the entire database with it.</li>
+    <li><strong>Remove cloud copies:</strong> if Android Auto Backup is switched on, delete the
+    app's backup from your Google Drive under Settings → Google → Backup, and delete any backup
+    files you exported yourself.</li>
+  </ul>
+  <p>There is no request to send us, because we hold nothing to delete.</p>
+
+  <h2>Children</h2>
+  <p>Daynotch is a general-purpose personal tracker and is not directed at children under
+  13. It collects no personal information from anyone, including children.</p>
+
+  <h2>Health information</h2>
+  <p>The app lets you record nutrition and exercise information for your own reference. That
+  information is stored only on your device and is never transmitted. Daynotch is not a
+  medical device, does not provide medical advice, and its built-in nutrition figures are
+  good-faith approximations from standard food-composition tables rather than clinically precise
+  values. Talk to a qualified professional before making health decisions.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>If the app ever changes in a way that affects this policy — for example if an optional
+  cloud-sync feature is added in a future version — this page will be updated before that version
+  is released, and the date at the top will change. Any feature that would send data off your
+  device will be optional and will ask you first.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy or about the app can go to
+  <a href="mailto:sagar.saini74@gmail.com">sagar.saini74@gmail.com</a>.</p>
+
+  <footer>
+    Daynotch · com.sagar.daynotch · This policy is published at the URL listed on the
+    app's Google Play store listing.
+  </footer>
+
+</main>
+
+
+</body></html>
